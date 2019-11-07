@@ -18,6 +18,7 @@ O sistema de uma forma geral, conta com um CRUD dos itens Colaborador e Sala, pe
  - Agendamento:
     Os campos persistidos na base Firebase, do Agendamento são: id, sala_id, colaborador_id, data_reserva, hora_inicial e hora_final. Representando quem é o solicitante (colaborador), qual sala ele reservou, e as informações de data e horário da reunião. O id é incrementado pelo sistema na base, a cada novo registro.
 
+[Documentação SDK utilizado Firebase-PHP](https://firebase-php.readthedocs.io/en/stable/)
 
 ***
 
