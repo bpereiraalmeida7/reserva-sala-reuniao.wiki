@@ -1,7 +1,7 @@
 ###  API
 
    Para o bom funcionamento da API na sua máquina, você precisa ter instalado:
-   * PHP> = 7.2.0
+   * PHP >= 7.2.0
    * Composer
 
 ### Frontend
