@@ -37,4 +37,9 @@ Algumas observações importantes:
  5. A api, procura pela rota em *routes/api.php*, que por sua vez chama o método no controller designado.
  6. O controller, se comunica com a classe *LaraFirebase.php* (que ler o arquivo json com as credenciais do banco, que está na pasta *secret* e executa as queries próprias do SKD). E então retorna o resultado para o controller, que retorna para o front (Angular), como requisições REST.
 
-*Para comunicação de sistemas que rodam em portas diferentes, é necessário a criação do CORS, habilitando a comunicação do front com a API.*
+*Para comunicação de sistemas que rodam em portas diferentes, é necessário a criação do [CORS](https://github.com/bpereiraalmeida7/reserva-sala-reuniao/blob/master/api-reserva/app/Http/Middleware/CorsMiddleware.php), habilitando a comunicação do front com a API.*
+
+**Instalações:**
+
+[Front]()
+[API]()
