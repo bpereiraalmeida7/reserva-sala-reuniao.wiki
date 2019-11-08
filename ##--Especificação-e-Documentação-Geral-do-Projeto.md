@@ -1,6 +1,4 @@
 
-##  Especificação e Documentação Geral do Projeto
-
 [Fluxo funcional](https://1drv.ms/u/s!AmCRtJPBeEWnhnWZBABBd1-k5iDy?e=b7XvuO)
 
 O sistema de uma forma geral, conta com um CRUD dos itens Colaborador e Sala, permitindo criação quando necessário, edição e exclusão dos registros. Itens esses que irão possibilitar a inserção de agendamentos, a partir de um filtro. O filtro funciona possibilitando ao usuário buscar as salas disponíveis de acordo com as características que a sala precisa ter para atender a reunião (computador, projetor e vídeo), e se ela(s) estão disponíveis na data, hora inicial e final escolhidas.
