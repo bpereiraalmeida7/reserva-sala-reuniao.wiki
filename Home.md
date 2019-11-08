@@ -3,10 +3,16 @@
 
 [Fluxo funcional](https://1drv.ms/u/s!AmCRtJPBeEWnhnWZBABBd1-k5iDy?e=b7XvuO)
 
-O sistema de uma forma geral, conta com um CRUD dos itens Colaborador e Sala, permitindo criação quando necessário, edição e exclusão dos registros.
+O sistema de uma forma geral, conta com um CRUD dos itens Colaborador e Sala, permitindo criação quando necessário, edição e exclusão dos registros. Itens esses que irão possibilitar a inserção de agendamentos, a partir de um filtro. O filtro funciona possibilitando ao usuário buscar as salas disponíveis de acordo com as características que a sala precisa ter para atender a reunião (computador, projetor e vídeo), e se ela(s) estão disponíveis na data, hora inicial e final escolhidas.
 
 ###### Arquitetura de Referência:
    A aplicação foi desenvolvida no modelo cliente-servidor, onde o backend é uma aplicação REST que se "comunica" com um banco não relacional, e expõe o resultado das requisições em uma interface web.
+
+###### Tecnologias utilizadas:
+   * Laravel 6 (API)
+   * Angular 8 (Frontend) + Bootstrap 4
+   * Firebase Realtime (Base de Dados)
+   * SDK Firebase-PHP
 
 ###### Collections (BD)
  - Colaborador:
@@ -39,7 +45,7 @@ Algumas observações importantes:
 
 *Para comunicação de sistemas que rodam em portas diferentes, é necessário a criação do [CORS](https://github.com/bpereiraalmeida7/reserva-sala-reuniao/blob/master/api-reserva/app/Http/Middleware/CorsMiddleware.php), habilitando a comunicação do front com a API.*
 
-**Instalações:**
+**Instalações rápidas:**
 
 [Front](https://github.com/bpereiraalmeida7/reserva-sala-reuniao/blob/master/front-reserva/README.md)  
 [API](https://github.com/bpereiraalmeida7/reserva-sala-reuniao/blob/master/api-reserva/README.md)
