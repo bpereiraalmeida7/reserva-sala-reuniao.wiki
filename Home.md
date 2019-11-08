@@ -41,7 +41,7 @@ Algumas observações importantes:
 
 **Instalações:**
 
-*[Front](https://github.com/bpereiraalmeida7/reserva-sala-reuniao/blob/master/front-reserva/README.md)  
-*[API](https://github.com/bpereiraalmeida7/reserva-sala-reuniao/blob/master/api-reserva/README.md)
+[Front](https://github.com/bpereiraalmeida7/reserva-sala-reuniao/blob/master/front-reserva/README.md)  
+[API](https://github.com/bpereiraalmeida7/reserva-sala-reuniao/blob/master/api-reserva/README.md)
 
 *Autora: Bianca Pereira*
