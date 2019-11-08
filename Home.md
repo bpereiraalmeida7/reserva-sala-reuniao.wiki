@@ -18,7 +18,8 @@ O sistema de uma forma geral, conta com um CRUD dos itens Colaborador e Sala, pe
  - Agendamento:
     Os campos persistidos na base Firebase, do Agendamento são: id, sala_id, colaborador_id, data_reserva, hora_inicial e hora_final. Representando quem é o solicitante (colaborador), qual sala ele reservou, e as informações de data e horário da reunião. O id é incrementado pelo sistema na base, a cada novo registro.
 
-[Documentação SDK utilizado: Firebase-PHP](https://firebase-php.readthedocs.io/en/stable/)
+As consultas foram utilizadas baseadas no SDK Firebase-PHP, já que não se trata de um banco relacional. Segue abaixo a documentação:
+[Documentação do SDK utilizado: Firebase-PHP](https://firebase-php.readthedocs.io/en/stable/)
 
 ***
 
@@ -27,3 +28,13 @@ O sistema de uma forma geral, conta com um CRUD dos itens Colaborador e Sala, pe
 Algumas observações importantes:
 - Ao fazer a configuração dos requisitos, para que os frameworks rodem (segue link de cada um nos Readme de cada sub-projeto, no site oficial), siga apenas a aba de pré-requisitos.
 - Ao fazer a instalação nos dois ambientes, perceba que eles irão gerar duas pastas, no Laravel gera a pasta 'vendor', e no Angular, a pasta 'node_modules'. Em ambas estão todas os códigos-fonte das bibliotecas de terceiros e as oficias de cada framework, para o bom funcionamento de módulos exportados (ex: animação, requisições http, biblioteca para integração com Firebase, e etc).
+- A estrutura principal das pastas na ordem, quando é feita uma requisição é:
+
+ 1. Começa no front (html), com a interação do usuário.
+ 2. O html se comunica com o componente.
+ 3. O componente se comunica com o *data.service* (onde se encontra as rotas da api).
+ 4. O *data.service* chama a rota da API, relacionada com o tipo de requisição feita pelo usuário.
+ 5. A api, procura pela rota em *routes/api.php*, que por sua vez chama o método no controller designado.
+ 6. O controller, se comunica com a classe *LaraFirebase.php* (que ler o arquivo json com as credenciais do banco, que está na pasta *secret* e executa as queries próprias do SKD). E então retorna o resultado para o controller, que retorna para o front (Angular), como requisições REST.
+
+*Para comunicação de sistemas que rodam em portas diferentes, é necessário a criação do CORS, habilitando a comunicação do front com a API.*
