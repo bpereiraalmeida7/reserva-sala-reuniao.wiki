@@ -1,3 +1,5 @@
+# Antes de iniciar o projeto, confira se a sua máquina cumpre os requisitos abaixo:
+
 ###  API
 
    Para o bom funcionamento da API na sua máquina, você precisa ter instalado:
