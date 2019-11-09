@@ -1,6 +1,6 @@
 ### Passos para executar o sistema:
 
-1. Passe pela etapa de requisitos de sistema
+1. Passe pela etapa de [requisitos de sistema]().
 2. Clone o projeto em algum diretório do seu computador fácil de encontrar, utilizando o terminal, ou com uma interface gráfica para Git, de sua preferência.
 3. A pasta principal do projeto clonado será: `reserva-sala`. Porém você verá ao entrar nesta pasta principal, mais duas pastas, `api-reserva` e `front-reserva`. O projeto foi dividido desta forma, para melhor entendimento da estrutura de pastas.
 4. Configure a API, entrando na pasta `api-reserva`, navegue até o caminho dela (dentro da pasta) no terminal, e instale as dependências: `composer install`. 
@@ -40,4 +40,4 @@ MIX_PUSHER_APP_CLUSTER="${PUSHER_APP_CLUSTER}"
 11. Rode o comando `npm install`, e todas as dependências e bibliotecas utilizadas pelo projeto, serão instaladas.
 12. Feito isso, execute o comando: `npm start` ou `ng serve`, para rodar a aplicação cliente (frontend) e deixe rodando.
 13. Note que ele irá compilar e executar no endereço default: `http://localhost:4200`.
-14. Abra esse endereço, no navegador, e pronto! Sua Aplicação estará pronta para ser [utilizada]().
+14. Abra esse endereço, no navegador, e pronto! Sua Aplicação estará pronta para ser [utilizada](https://github.com/bpereiraalmeida7/reserva-sala-reuniao/wiki/Especifica%C3%A7%C3%A3o-e-Documenta%C3%A7%C3%A3o-Geral-do-Projeto).
