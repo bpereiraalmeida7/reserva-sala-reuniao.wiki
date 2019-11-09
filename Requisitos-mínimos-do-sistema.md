@@ -10,4 +10,4 @@
 
    Para o bom funcionamento do frontend na sua máquina, você precisa ter instalado:
    * [Node.js](https://nodejs.org/en/)
-   * Angular CLI - `npm install -g @angular/cli` (Execute no terminal)
+   * Angular CLI - `npm install -g @angular/cli` (Execute no terminal).
